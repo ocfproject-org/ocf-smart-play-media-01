@@ -1,0 +1,56 @@
+{
+  "assets": {
+    "original-OCF-AUT-001": {
+      "bytes": 84603237,
+      "sha256": "711163a44d01a969b612aafdd3dabda001c310ae84696e7e8a266b52130c09c6",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-AUT-001---Automatic-Action---en-US---Mike---Original-Voice---v0.3.0-b69ce8dbf82d.flac"
+    },
+    "original-OCF-BOD-003": {
+      "bytes": 68156436,
+      "sha256": "bdc72367a2b63839984b655901c9d62475fab5f78921a28cf3fc65fdab19cf25",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-BOD-003---Comfort---en-US---Mike---Original-Voice---v0.3.0-bb9a658ffe9f.flac"
+    },
+    "original-OCF-BOD-011": {
+      "bytes": 83514781,
+      "sha256": "f310c339444d1e9fdd8ea045678181d495a45b8585b1d82de96243c401b60755",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-BOD-011---Hormonal-Transitions---en-US---Mike---Original-Voice---v0.3.0-5f36845cc7ec.flac"
+    },
+    "original-OCF-COG-001": {
+      "bytes": 86671097,
+      "sha256": "d3f9a55fb474c2ba2d7f8011313dd7feb5b51643e94fc681b7f8ed9c92c6ad98",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-COG-001---Information-Access---en-US---Mike---Original-Voice---v0.3.0-dbd77f59ca50.flac"
+    },
+    "original-OCF-COG-003": {
+      "bytes": 80700432,
+      "sha256": "16fbe5786c736bc206a12ed42a823844e8f350fa2b80c3d6e6778ddb421f5ab3",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-COG-003---Contemplation---en-US---Mike---Original-Voice---v0.3.0-703a0ce25ec8.flac"
+    },
+    "original-OCF-EXP-007": {
+      "bytes": 101838307,
+      "sha256": "40b31fb003354e375e7bdd5732d4ccfc14711f2c293a4722861c9840255ed655",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-EXP-007---Energy-Ball---en-US---Mike---Original-Voice---v0.3.0-dcc4f79302ed.flac"
+    },
+    "original-OCF-FND-004": {
+      "bytes": 75254488,
+      "sha256": "ee40e9c63155237469b9526bcddd177e49df34d3787acd7ca37bc48b13ff58da",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-FND-004---Relax---en-US---Mike---Original-Voice---v0.3.0-c6aabe04b4bf.flac"
+    },
+    "original-OCF-PRF-001": {
+      "bytes": 79182045,
+      "sha256": "152b5934eb2a6af8cb1a3ed0754930276fce934c78de6785d49332b0deddac44",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-PRF-001---Do-This-Now---en-US---Mike---Original-Voice---v0.3.0-7e391558ed74.flac"
+    },
+    "original-OCF-SLP-002": {
+      "bytes": 76212497,
+      "sha256": "82c15e25d495f47578a8fdb777338df0802c24240476892497ddf518253e7b11",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-SLP-002---Sleep---en-US---Mike---Original-Voice---v0.3.0-38c50c6dc357.flac"
+    },
+    "original-OCF-SLP-005": {
+      "bytes": 81739661,
+      "sha256": "26d49b43ee19b38ebc15e88a0bcdd142c0739de51785aa396902fe9d198fb107",
+      "source": "https://github.com/ocfproject-org/open-consciousness-functions-audio/releases/download/audio-0.3.0/OCF-SLP-005---Sleep-Easy---en-US---Mike---Original-Voice---v0.3.0-a8938e3f505c.flac"
+    }
+  },
+  "route": "v0.3.0",
+  "schema": 1
+}
